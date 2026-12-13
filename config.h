@@ -236,7 +236,6 @@ static const char *const autostart[] = {
 	"xsettingsd", NULL,   /* XSETTINGS: live GTK theme changes (darkman's gtk3.sh writes its config) */
 	"udiskie", "--tray", NULL,
 	"blueman-applet", NULL,
-	"poweralertd", "-s", NULL,   /* battery/charger notifications from UPower events */
 	"power-profile-notify", NULL, /* notify on power mode changes (Fn+Q) */
 	"clipmenud", NULL,
 	"darkman", "run", NULL,
